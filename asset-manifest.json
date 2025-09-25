@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/biat/static/css/main.7f54aaee.css",
+    "main.js": "/biat/static/js/main.b9c5d04e.js",
+    "index.html": "/biat/index.html",
+    "main.7f54aaee.css.map": "/biat/static/css/main.7f54aaee.css.map",
+    "main.b9c5d04e.js.map": "/biat/static/js/main.b9c5d04e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f54aaee.css",
+    "static/js/main.b9c5d04e.js"
+  ]
+}
